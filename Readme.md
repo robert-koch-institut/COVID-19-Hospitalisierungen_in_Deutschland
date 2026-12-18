@@ -1,3 +1,12 @@
+> [!IMPORTANT]
+> **Einstellung des Datensatzes am 18.12.2026**
+> 
+> Die Berichterstattung der für die epidemiologische Überwachung besonders relevanten Erreger akuter Atemwegserkrankungen (SARS-CoV-2, Influenzaviren, RSV) wurde Ende 2026 angeglichen. Daher wurden einige COVID-19-Datenveröffentlichungen des Robert Koch-Instituts und damit die Aktualisierung dieses Datensatzes eingestellt.
+> 
+> Die am 18.12.2026 publizierten Daten repräsentieren den finalen Datenstand dieses Datensatzes. 
+> Weitere Informationen dazu finden Sie unter [https://github.com/orgs/robert-koch-institut/discussions/1](https://github.com/orgs/robert-koch-institut/discussions/1).
+
+---------
 <!-- HEADER_START: {"lang": "de"} -->
 
 
@@ -56,7 +65,7 @@ Um den Trend der Anzahl von Hospitalisierungen und der 7-Tage-Hospitalisierungsi
 
 ### Administrative und organisatorische Angaben  
 
-Die zugrundeliegenden Hospitalisierungsdaten werden an das Robert Koch-Institut (RKI) über das Meldesystem gemäß IfSG übermittelt. Zuständig für den Betrieb des Meldesystems ist das [Fachgebiet 32 | Surveillance | ÖGD-Kontaktstelle](https://www.rki.de/fg32) des RKI. Die Verarbeitung und Aufbereitung der im Meldesystem vorliegenden Rohdaten erfolgt durch das [Fachgebiet IT 4 | Infektionsepidemiologische Fach-IT und Anwendungsentwicklung](https://www.rki.de/fg31). Die Berechnung der adjustierten Anzahl hospitalisierter Fälle und der adjustierten 7-Tage-Hospitalisierungsinzidenz erfolgt durch [Matthias an der Heiden](https://orcid.org/0000-0001-5863-4549), wissenschaftlicher Mitarbeiter des [Fachgebiet 34 | HIV/AIDS und andere sexuell oder durch Blut übertragbare Infektionen](https://www.rki.de/fg34). Inhaltliche Fragen bezüglich der COVID-19-Hospitalisierungen in Deutschland können an das RKI unter [info@rki.de](mailto:info@rki.de) gestellt werden.  
+Die zugrundeliegenden Hospitalisierungsdaten werden an das Robert Koch-Institut (RKI) über das Meldesystem gemäß IfSG übermittelt. Zuständig für den Betrieb des Meldesystems ist das [Fachgebiet 32 | Surveillance und elektronisches Melde- und Informationssystem (DEMIS) | ÖGD-Kontaktstelle](https://www.rki.de/fg32) des RKI. Die Verarbeitung und Aufbereitung der im Meldesystem vorliegenden Rohdaten erfolgt durch das [Fachgebiet IT 4 | Infektionsepidemiologische Fach-IT und Anwendungsentwicklung](https://www.rki.de/fg31). Die Berechnung der adjustierten Anzahl hospitalisierter Fälle und der adjustierten 7-Tage-Hospitalisierungsinzidenz erfolgt durch [Matthias an der Heiden](https://orcid.org/0000-0001-5863-4549), wissenschaftlicher Mitarbeiter des [Fachgebiet 34 | HIV/AIDS und andere sexuell oder durch Blut übertragbare Infektionen](https://www.rki.de/fg34). Inhaltliche Fragen bezüglich der COVID-19-Hospitalisierungen in Deutschland können an das RKI unter [info@rki.de](mailto:info@rki.de) gestellt werden.  
 Die Veröffentlichung der Daten, die Datenkuration sowie das Qualitätsmanagement der (Meta-)Daten erfolgt durch das Fachgebiet [MF 4 | Forschungsdatenmanagement](https://www.rki.de/mf4). Fragen zum Datenmanagement können an das Open Data Team des Fachgebiets MF4 gerichtet werden ([OpenData@rki.de](mailto:OpenData@rki.de)).  
 
 ### Erhebung und Aufbereitung der Daten  
