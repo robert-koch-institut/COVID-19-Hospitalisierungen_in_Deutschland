@@ -4,7 +4,7 @@
   "resource_type": {
     "id": "dataset"
   },
-  "publication_date": "2026-12-17",
+  "publication_date": "2026-12-21",
   "creators": [
     {
       "person_or_org": {
@@ -110,10 +110,10 @@
     }
   ],
   "publisher": "Zenodo",
-  "version": "2026-12-17",
+  "version": "2026-12-21",
   "dates": [
     {
-      "date": "2026-12-17T07:15:15+01:00",
+      "date": "2026-12-21T10:11:36+01:00",
       "type": {
         "id": "created"
       },
